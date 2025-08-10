@@ -1,0 +1,36 @@
+# Proposta de Redução de Custos com AWS para a Absterdam Farmacêutica
+
+Este repositório contém um projeto de proposta para a implementação de serviços da Amazon Web Services (AWS) com o objetivo de reduzir custos operacionais em uma empresa farmacêutica fictícia, a Absterdam.
+
+---
+
+## RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+
+**Data:** 10 de agosto de 2025
+**Empresa:** Absterdam Farmacêutica (Hub de Distribuição)
+**Responsável:** Italo Antonio Costa Felisbino
+
+### Introdução
+Este relatório apresenta a proposta de implementação de três serviços estratégicos da Amazon Web Services (AWS) na empresa Absterdam Farmacêutica, realizado por Italo Antonio. O objetivo do projeto é demonstrar como a adoção inicial da nuvem AWS pode gerar uma diminuição significativa e imediata nos custos operacionais, eliminando a necessidade de grandes investimentos em infraestrutura física.
+
+### Descrição do Projeto
+O projeto foi dividido em 3 etapas, cada uma focada em um pilar de custo da infraestrutura de TI tradicional. A seguir, descrevemos os serviços propostos:
+
+#### Etapa 1: Amazon EC2 com Auto Scaling
+* **Foco da ferramenta:** Redução de custos com servidores e otimização de performance.
+* **Descrição de caso de uso:** Substituir os servidores físicos atuais (que rodam o sistema de pedidos e gestão de estoque) por servidores virtuais na AWS. Com o EC2, a empresa deixa de gastar com a compra de hardware, manutenção e altos custos de energia elétrica. Usando o Auto Scaling, o sistema se ajusta automaticamente à demanda: usa mais capacidade em horários de pico (ex: fim de mês) e reduz ao mínimo em períodos de baixa atividade (ex: madrugadas), garantindo que a Absterdam pague **exclusivamente** pelo que utiliza.
+
+#### Etapa 2: Amazon S3 (Simple Storage Service)
+* **Foco da ferramenta:** Armazenamento de dados seguro, durável e de baixo custo.
+* **Descrição de caso de uso:** Armazenar de forma centralizada e segura todos os documentos da empresa, como notas fiscais, catálogos de produtos, registros de lotes e backups. O custo de armazenamento no S3 é drasticamente inferior ao de manter discos e storages físicos. Além disso, podemos classificar os dados: documentos mais antigos e raramente acessados são movidos para uma classe de armazenamento ainda mais barata (S3 Glacier), otimizando custos e mantendo a conformidade regulatória por anos.
+
+#### Etapa 3: Amazon RDS (Relational Database Service)
+* **Foco da ferramenta:** Simplificar a gestão de bancos de dados e reduzir custos operacionais.
+* **Descrição de caso de uso:** Migrar o banco de dados de clientes, produtos e inventário para o Amazon RDS. O RDS automatiza tarefas complexas e caras que hoje exigiriam um profissional especializado, como a realização de backups diários, atualizações de segurança e garantia de alta disponibilidade. Isso reduz o risco de paradas (que geram perda de vendas) e libera a equipe para focar em atividades que agreguem mais valor ao negócio.
+
+### Conclusão
+A implementação destes três serviços na Absterdam Farmacêutica tem como esperado **uma redução direta nos custos com hardware, energia e mão de obra especializada em TI, além de um aumento na segurança e na eficiência operacional**. A empresa ganhará agilidade para crescer sem a necessidade de novos investimentos pesados em infraestrutura. Recomenda-se a aprovação deste projeto inicial e a contínua exploração de novas tecnologias em nuvem para otimizar ainda mais os processos da empresa.
+
+### Anexos (Exemplos)
+* Anexo A: Planilha de Comparativo de Custo - On-Premises vs. AWS (Estimativa)
+* Anexo B: Cronograma de Implementação - 90 dias
